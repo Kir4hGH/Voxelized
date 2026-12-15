@@ -1,5 +1,11 @@
+<div align="center">
+
 # Voxelized
- Resource Pack to voxel-like changer
+
+![voxelized_demo](https://github.com/user-attachments/assets/71d6c5e5-4bc5-4d36-9acd-b79733ee54c4)
+**Resource Pack to voxel-like changer**
+
+</div>
 
 # How it works
 
